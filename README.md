@@ -1,8 +1,8 @@
 # DL- Developing a Neural Network Classification Model using Transfer Learning
 
-### Name: Ragul K R
+### Name:RAJU D
 
-### Register Number: 212224240123
+### Register Number: 212224240128
 
 ## AIM
 To develop an image classification model using transfer learning with VGG19 architecture for the given dataset.
